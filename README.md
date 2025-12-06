@@ -249,5 +249,5 @@ languages:
 
 5. **Optimal Skills for Market Value:** Combining core cloud skills (AWS/Azure) with emerging specialties like container orchestration, infrastructure-as-code, and cloud security provides the strongest balance of demand and earning potential in the cloud job market.
    
-### Closing Thouhts
+### Closing Thoughts
 This project strengthened my SQL expertise and offered valuable insights into the cloud computing job market. The findings provide clear guidance on which cloud skills to prioritize when planning learning paths or job search strategies. Aspiring cloud professionals can better position themselves in a competitive industry by focusing on high-demand skills and those associated with higher salaries. Overall, this analysis underscores the importance of continuous skill development and staying aligned with emerging technologies in the rapidly evolving field of cloud computing.
